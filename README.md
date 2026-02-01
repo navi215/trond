@@ -1,1 +1,3 @@
 # trond
+
+making software technology 
